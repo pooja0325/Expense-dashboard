@@ -1,0 +1,25 @@
+body{margin:0;font-family:Arial,sans-serif}
+.app{padding:20px;background:#f4f6f9;min-height:100vh}
+.dark{background:#1e1e1e;color:white}
+.cards{display:flex;gap:15px;margin:20px 0}
+.card{background:white;padding:15px;border-radius:10px;flex:1}
+.dark .card{background:#333}
+.form{display:flex;gap:10px;margin-bottom:15px}
+input,select,button{padding:10px}
+.search{width:100%;margin-bottom:15px}
+table{width:100%;border-collapse:collapse;background:white}
+.dark table{background:#333}
+th,td{border:1px solid #ccc;padding:10px;text-align:center}
+.app{
+  color:#222;
+}
+.dark{
+  color:white
+}
+h1{
+  text-align: center;
+  color: #222;
+}
+.dark h1{
+color: white;
+}
